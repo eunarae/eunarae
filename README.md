@@ -1,7 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:FFF0E1,100:FFA2B2&height=300&section=header&text=Eunnarae%20Song&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40)
 
 ### Hi, I'm BX Designer Eunnarae Song Ꙭ̮
-[I'm a student aspiring to be a UI/UX designer, primarily focusing on web and app design. With a penchant for challenges and a proactive attitude, I often take on projects and participate in hackathons. While I mostly take on leadership roles within teams, I also excel in supporting my teammates. To facilitate smooth communication with developers, I've independently studied and enhanced my understanding of development. Particularly, I have experience working as a developer in the gaming industry, which has instilled in me a knack for leading efficient processes and meticulous work.
+I'm a student aspiring to be a UI/UX designer, primarily focusing on web and app design. With a penchant for challenges and a proactive attitude, I often take on projects and participate in hackathons. While I mostly take on leadership roles within teams, I also excel in supporting my teammates. To facilitate smooth communication with developers, I've independently studied and enhanced my understanding of development. Particularly, I have experience working as a developer in the gaming industry, which has instilled in me a knack for leading efficient processes and meticulous work.
 
 - - -
 
